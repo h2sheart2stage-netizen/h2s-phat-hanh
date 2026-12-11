@@ -9,8 +9,14 @@ Mac Apple Silicon / Intel · macOS 14+ · [Tiếng Việt](#tiếng-việt) · [
 | Dọn rác · Cleanup | Bản đồ ổ đĩa · Disk space map |
 |---|---|
 | <img src="images/clean-cleanup.png" alt="Rác hệ thống theo nhóm · Junk by category"> | <img src="images/clean-disk-map.png" alt="Bản đồ dung lượng thư mục · Folder size map"> |
-| **File trùng · Duplicate files** | **Thanh menu · Menu bar** |
-| <img src="images/clean-duplicates.png" alt="Các nhóm file trùng · Duplicate file groups"> | <p align="center"><img src="images/clean-menu-bar.png" width="300" alt="Bảng theo dõi trên thanh menu · Menu bar monitor"></p> |
+
+**File trùng · Duplicate files**
+
+<p align="center"><img src="images/clean-duplicates.png" width="800" alt="Các nhóm file trùng · Duplicate file groups"></p>
+
+**Bảng trên thanh menu · Menu bar monitor**
+
+<p align="center"><img src="images/clean-menu-bar.png" width="320" alt="Bảng theo dõi trên thanh menu · Menu bar monitor"></p>
 
 <sub>Ảnh dùng dữ liệu mẫu · Screenshots use sample data.</sub>
 
